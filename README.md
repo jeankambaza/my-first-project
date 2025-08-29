@@ -1,8 +1,8 @@
 # my-first-project
 //Rockview university-main campus
 //ict 113
-//student name: Peter mufaya
-//student No: 2025550296
+//student name: jean kambaza 
+//student No: 202510123980
 
 #include <stdio.h>
 
